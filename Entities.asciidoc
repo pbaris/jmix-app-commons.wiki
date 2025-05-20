@@ -1,7 +1,11 @@
-== StandardEntity (@MappedSuperclass)
+== StandardEntity
+
 `@since 1.0.0`
 
-== Country (enum)
+A `@MappedSuperclass` that can serve as the base class for other entities, providing common fields and mappings.
+
+== Country
+
 `@since 1.0.0`
 
 An enum that provides all 249 countries, including their corresponding *ISO Alpha-2*, *ISO Alpha-3* and *ISO Numeric* codes for each country.
