@@ -1,0 +1,30 @@
+== StandardEntity (@MappedSuperclass)
+`@since 1.0.0`
+
+== Country (enum)
+`@since 1.0.0`
+
+An enum that provides all 249 countries, including their corresponding *ISO Alpha-2*, *ISO Alpha-3* and *ISO Numeric* codes for each country.
+
+Can be used as a datatype in an entity and as a select field in the data views.
+
+[source,java]
+----
+@Column(name = "COUNTRY") 
+private String country;
+
+public Country getCountry() {
+    return country == null ? null : Country.fromId(country);
+}
+
+public void setCountry(final Country country) {
+    this.country = country == null ? null : country.getId();
+}
+----
+
+[source,xml]
+----
+<formLayout id="form" dataContainer="theDc">
+    <select id="countryField" property="country"/>
+</formLayout>
+----
