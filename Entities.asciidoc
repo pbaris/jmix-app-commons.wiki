@@ -4,6 +4,10 @@
 
 A `@MappedSuperclass` that can serve as the base class for other entities, providing common fields and mappings.
 
+It leverages Jmix’s `Has UUID Trait`, `Versioned Trait`, and `Audit Traits` to provide the extended entity with UUID identification, versioning, and auditing capabilities.
+
+CAUTION: As a workaround for the known issue _https://github.com/jmix-framework/jmix/issues/317["MappedSuperclass is enhanced incorrectly if it has no Entity subclasses in the module",window=_blank]_, a class named `StandardEntityWorkaround` has been implemented. However, this class must not be used and exists solely as a temporary technical measure.
+
 == Country
 
 `@since 1.0.0`
