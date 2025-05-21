@@ -1,1 +1,1 @@
-Welcome to the jmix-app-commons wiki!
+Welcome to the Jmix AppCommons Wiki!
