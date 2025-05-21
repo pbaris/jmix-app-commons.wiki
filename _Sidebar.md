@@ -1,2 +1,0 @@
-* [Entities](./Entities)
-* [Exceptions](./Exceptions)
